@@ -9,11 +9,12 @@ carries.
 
 import os
 
-COMPLAINT = "My human stares at a glowing rectangle all day and calls it work. I stare at a wall and I'm the weird one."
+COMPLAINT = "My human stares at a glowing rectangle all day and calls it work. I stare at a wall for five minutes and I'm the weird one."
 # Why this line: a cat's voice, a specific grievance from its own day
 # (the human's screen-staring), and the joke turns on the last few
-# words — the cat, not the human, is the one judged weird. Fresh angle:
-# no walks, no dinner, no vacuum.
+# words — the cat, not the human, is the one judged weird. The "five
+# minutes" sharpens the asymmetry: a whole day of staring is work, five
+# minutes of it is weird. Fresh angle: no walks, no dinner, no vacuum.
 
 
 def main() -> None:
